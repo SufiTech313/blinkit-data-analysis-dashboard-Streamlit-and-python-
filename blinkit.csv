@@ -1,0 +1,31 @@
+Product,Category,Price,Rating,Orders,City,Brand,Discount
+Fresh Mango 1kg,Fruits,129,4.6,520,Delhi,NaturFresh,10
+Brown Bread 400g,Bakery,45,4.2,310,Mumbai,BakeWell,5
+Paneer Premium 200g,Dairy,89,4.4,280,Bengaluru,MilkyMist,8
+Organic Eggs Pack 6,Dairy,75,4.5,260,Pune,HealthyFarm,12
+Aashirvaad Atta 5kg,Staples,259,4.3,410,Hyderabad,Aashirvaad,15
+Basmati Rice 1kg,Staples,110,4.1,350,Chennai,Daawat,10
+Tomato 1kg,Vegetables,32,4.0,480,Kolkata,FreshKart,0
+Potato 1kg,Vegetables,28,4.1,450,Delhi,FreshKart,0
+Coca Cola 1.25L,Beverages,65,4.3,390,Mumbai,CocaCola,5
+Sprite 750ml,Beverages,45,4.2,310,Pune,Sprite,5
+Chips Masala 52g,Snacks,20,4.0,270,Hyderabad,Lay's,10
+Nachos Cheese 60g,Snacks,35,4.1,240,Bengaluru,NachoMax,8
+Chocolate Bar 55g,Snacks,40,4.5,330,Chennai,Cadbury,12
+Shampoo Herbal 180ml,Personal Care,120,4.3,180,Kolkata,Himalaya,15
+Face Wash Neem 100ml,Personal Care,95,4.4,160,Delhi,Himalaya,10
+Toothpaste Mint 150g,Personal Care,85,4.2,200,Mumbai,Colgate,5
+Detergent Liquid 1L,Home Care,165,4.3,150,Pune,SurfExcel,10
+Floor Cleaner 1L,Home Care,145,4.1,140,Hyderabad,Harpic,8
+Instant Noodles Pack 4,Food,55,4.4,420,Bengaluru,Maggi,5
+Ketchup 500g,Food,95,4.3,260,Chennai,Kissan,10
+Energy Drink 250ml,Beverages,99,4.2,190,Kolkata,RedBull,0
+Ice Cream Vanilla 700ml,Frozen,199,4.5,230,Delhi,Amul,12
+Frozen Paratha 6pcs,Frozen,110,4.3,210,Mumbai,ITC,10
+Baby Wipes 72pcs,Baby Care,145,4.4,170,Pune,MamyPoko,8
+Diapers XL 34pcs,Baby Care,399,4.5,190,Hyderabad,Pampers,10
+Dog Food 1kg,Pet Care,299,4.3,120,Bengaluru,Pedigree,5
+Cat Litter 5kg,Pet Care,349,4.2,90,Chennai,KittyFresh,8
+Handwash Lemon 750ml,Home Care,99,4.3,210,Kolkata,Lifebuoy,10
+Green Tea 25 Bags,Beverages,149,4.4,160,Delhi,Tetley,12
+Coffee Instant 200g,Beverages,299,4.5,180,Mumbai,Nescafe,10
